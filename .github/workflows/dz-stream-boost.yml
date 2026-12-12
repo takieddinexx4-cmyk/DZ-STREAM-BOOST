@@ -22,6 +22,8 @@ jobs:
         run: |
           $b64 = Get-Content src/DZStreamBoost.App/Assets/icon.ico.b64 -Raw
           [IO.File]::WriteAllBytes("src/DZStreamBoost.App/Assets/icon.ico", [Convert]::FromBase64String($b64.Trim()))
+          $logo = Get-Content src/DZStreamBoost.App/Assets/dz-logo.png.b64 -Raw
+          [IO.File]::WriteAllBytes("src/DZStreamBoost.App/Assets/dz-logo.png", [Convert]::FromBase64String($logo.Trim()))
 
       - name: Setup .NET 8
         uses: actions/setup-dotnet@v4
@@ -63,12 +65,36 @@ jobs:
           }
           Write-Host "Smoke test passed (exit 0)."
 
-      - name: Portable zip
+      - name: Portable zip (x64)
         shell: pwsh
         run: |
           New-Item -ItemType Directory -Force dist | Out-Null
           Compress-Archive -Path publish\* `
-            -DestinationPath dist\DZStreamBoost-Portable-1.0.0-beta.1.zip -Force
+            -DestinationPath dist\DZStreamBoost-Portable-win-x64-1.0.0-beta.2.zip -Force
+
+      - name: Publish portable x86
+        run: >
+          dotnet publish src/DZStreamBoost.App/DZStreamBoost.App.csproj
+          -c Release -r win-x86 --self-contained true
+          -p:PublishSingleFile=true
+          -p:IncludeNativeLibrariesForSelfExtract=true
+          -o publish-x86
+
+      - name: Package portable x86
+        shell: pwsh
+        run: Compress-Archive -Path publish-x86\* -DestinationPath dist\DZStreamBoost-Portable-win-x86-1.0.0-beta.2.zip -Force
+
+      - name: Publish portable ARM64
+        run: >
+          dotnet publish src/DZStreamBoost.App/DZStreamBoost.App.csproj
+          -c Release -r win-arm64 --self-contained true
+          -p:PublishSingleFile=true
+          -p:IncludeNativeLibrariesForSelfExtract=true
+          -o publish-arm64
+
+      - name: Package portable ARM64
+        shell: pwsh
+        run: Compress-Archive -Path publish-arm64\* -DestinationPath dist\DZStreamBoost-Portable-win-arm64-1.0.0-beta.2.zip -Force
 
       - name: Install Inno Setup
         shell: pwsh
@@ -93,7 +119,7 @@ jobs:
       - name: Upload artifacts
         uses: actions/upload-artifact@v4
         with:
-          name: DZStreamBoost-1.0.0-beta.1
+          name: DZStreamBoost-1.0.0-beta.2
           path: dist/*
           if-no-files-found: error
 
