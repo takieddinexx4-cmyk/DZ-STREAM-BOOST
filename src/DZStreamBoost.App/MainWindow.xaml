@@ -4,7 +4,7 @@
         xmlns:shell="clr-namespace:System.Windows.Shell;assembly=PresentationFramework"
         Title="DZ STREAM BOOST" Width="1280" Height="800" MinWidth="1080" MinHeight="680"
         WindowStyle="None" ResizeMode="CanResize" Background="Transparent"
-        FontFamily="{StaticResource DzFont}" Foreground="{StaticResource DzText}"
+        FontFamily="{StaticResource DzFont}" Foreground="{StaticResource DzTextBrush}"
         WindowStartupLocation="CenterScreen">
   <shell:WindowChrome.WindowChrome>
     <shell:WindowChrome CaptionHeight="0" ResizeBorderThickness="7"

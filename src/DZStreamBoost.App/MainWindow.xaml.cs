@@ -178,7 +178,7 @@ public partial class MainWindow : Window
         _firstNav = false;
 
         foreach (var (key, btn) in _navButtons)
-            btn.Foreground = key == page ? Ui.Brush("DzText") : Ui.Brush("DzMuted");
+            btn.Foreground = key == page ? Ui.Brush("DzTextBrush") : Ui.Brush("DzMuted");
 
         if (!animate || _vm.ReducedMotion)
         {

@@ -19,7 +19,7 @@
   <SolidColorBrush x:Key="DzSurface" Color="{StaticResource DzSurfaceColor}"/>
   <SolidColorBrush x:Key="DzSurface2" Color="{StaticResource DzSurface2Color}"/>
   <SolidColorBrush x:Key="DzBorder" Color="{StaticResource DzBorderColor}"/>
-  <SolidColorBrush x:Key="DzText" Color="{StaticResource DzTextColor}"/>
+  <SolidColorBrush x:Key="DzTextBrush" Color="{StaticResource DzTextColor}"/>
   <SolidColorBrush x:Key="DzMuted" Color="{StaticResource DzMutedColor}"/>
   <SolidColorBrush x:Key="DzAccent" Color="{StaticResource DzAccentColor}"/>
   <SolidColorBrush x:Key="DzAccent2" Color="{StaticResource DzAccent2Color}"/>

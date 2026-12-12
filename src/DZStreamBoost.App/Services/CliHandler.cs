@@ -36,7 +36,13 @@ public static class CliHandler
             switch (args[0])
             {
                 case "--smoke-test":
-                    // CI launch smoke test: prove the packaged exe starts and exits cleanly.
+                    // CI launch smoke test: build the real main window so XAML
+                    // resource/style errors fail CI instead of the user's PC.
+                    var vm = new ViewModels.MainViewModel();
+                    vm.ApplyLanguageDictionary();
+                    var window = new MainWindow(vm);
+                    window.Show();
+                    window.Close();
                     Console.WriteLine("DZ STREAM BOOST smoke test OK");
                     AppLog.Info("Smoke test run.");
                     return 0;
