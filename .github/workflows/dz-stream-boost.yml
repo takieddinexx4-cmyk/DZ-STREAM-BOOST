@@ -1,0 +1,106 @@
+name: DZ STREAM BOOST
+
+on:
+  push:
+    branches: [main]
+    tags: ["v*"]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: windows-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Restore app icon from base64
+        shell: pwsh
+        run: |
+          $b64 = Get-Content src/DZStreamBoost.App/Assets/icon.ico.b64 -Raw
+          [IO.File]::WriteAllBytes("src/DZStreamBoost.App/Assets/icon.ico", [Convert]::FromBase64String($b64.Trim()))
+
+      - name: Setup .NET 8
+        uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: "8.0.x"
+
+      - name: Validate project files
+        shell: pwsh
+        run: python scripts/validate.py
+
+      - name: Restore
+        run: dotnet restore DZStreamBoost.sln
+
+      - name: Build (Release)
+        run: dotnet build DZStreamBoost.sln -c Release --no-restore
+
+      - name: Test
+        run: dotnet test DZStreamBoost.sln -c Release --no-build
+
+      - name: Publish self-contained win-x64 single file
+        run: >
+          dotnet publish src/DZStreamBoost.App/DZStreamBoost.App.csproj
+          -c Release -r win-x64 --self-contained true
+          -p:PublishSingleFile=true
+          -p:IncludeNativeLibrariesForSelfExtract=true
+          -o publish
+
+      - name: Packaged-app launch smoke test
+        shell: pwsh
+        run: |
+          $proc = Start-Process -FilePath "publish\DZStreamBoost.exe" `
+            -ArgumentList "--smoke-test" -PassThru -NoNewWindow
+          if (-not $proc.WaitForExit(60000)) {
+            $proc.Kill()
+            throw "Smoke test timed out after 60s"
+          }
+          if ($proc.ExitCode -ne 0) {
+            throw "Smoke test exited with code $($proc.ExitCode)"
+          }
+          Write-Host "Smoke test passed (exit 0)."
+
+      - name: Portable zip
+        shell: pwsh
+        run: |
+          New-Item -ItemType Directory -Force dist | Out-Null
+          Compress-Archive -Path publish\* `
+            -DestinationPath dist\DZStreamBoost-Portable-1.0.0-beta.1.zip -Force
+
+      - name: Install Inno Setup
+        shell: pwsh
+        run: choco install innosetup -y --no-progress
+
+      - name: Build installer
+        shell: pwsh
+        run: |
+          $iscc = "${env:ProgramFiles(x86)}\Inno Setup 6\ISCC.exe"
+          & $iscc /DSourceDir="$PWD\publish" installer\DZStreamBoost.iss
+          if ($LASTEXITCODE -ne 0) { throw "Inno Setup failed ($LASTEXITCODE)" }
+
+      - name: SHA256SUMS
+        shell: pwsh
+        run: |
+          Get-ChildItem dist -File | ForEach-Object {
+            $hash = (Get-FileHash $_.FullName -Algorithm SHA256).Hash.ToLower()
+            "$hash  $($_.Name)"
+          } | Set-Content dist\SHA256SUMS.txt -Encoding ascii
+          Get-Content dist\SHA256SUMS.txt
+
+      - name: Upload artifacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: DZStreamBoost-1.0.0-beta.1
+          path: dist/*
+          if-no-files-found: error
+
+      - name: Release on tag
+        if: startsWith(github.ref, 'refs/tags/v')
+        uses: softprops/action-gh-release@v2
+        with:
+          files: dist/*
+          generate_release_notes: true
+          prerelease: ${{ contains(github.ref, 'beta') }}
