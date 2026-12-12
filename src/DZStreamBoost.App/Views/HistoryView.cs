@@ -57,15 +57,15 @@ public sealed class HistoryView : UserControl
             }
             foreach (var item in lines)
             {
-                bool error = item.Line.Contains("[ERROR]") || item.Line.Contains("OPERATION|FAILED") || item.Line.Contains("VERIFICATION|FAILED");
-                bool success = item.Line.Contains("OPERATION|SUCCESS") || item.Line.Contains("VERIFICATION|SUCCESS");
+                bool isError = item.Line.Contains("[ERROR]") || item.Line.Contains("OPERATION|FAILED") || item.Line.Contains("VERIFICATION|FAILED");
+                bool isSuccess = item.Line.Contains("OPERATION|SUCCESS") || item.Line.Contains("VERIFICATION|SUCCESS");
                 var text = new TextBlock
                 {
                     Text = item.Line,
                     TextWrapping = TextWrapping.Wrap,
                     FontFamily = new FontFamily("Consolas"),
                     FontSize = 11.5,
-                    Foreground = Ui.Brush(error ? "DzDanger" : success ? "DzAccent" : "DzTextBrush"),
+                    Foreground = Ui.Brush(isError ? "DzDanger" : isSuccess ? "DzAccent" : "DzTextBrush"),
                     Margin = new Thickness(0, 3, 0, 3)
                 };
                 _entries.Children.Add(text);
