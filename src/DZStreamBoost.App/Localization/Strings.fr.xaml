@@ -1,0 +1,163 @@
+<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <!-- DZ STREAM BOOST strings: fr (152 keys, same keys in ar/en/fr) -->
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="AppTitle">DZ STREAM BOOST</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="AppTagline">Optimisation jeux et streaming — sûre et réversible</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="GrpMain">PRINCIPAL</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="GrpAdvanced">AVANCÉ</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="GrpTools">OUTILS</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="GrpSystem">SYSTÈME</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="NavDashboard">Tableau de bord</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="NavProfiles">Profils</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="NavTweaks">Réglages avancés</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="NavStartup">Démarrage et services</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="NavApps">Applications</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="NavFixes">Réparations</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="NavCleanup">Nettoyage et RAM</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="NavNetwork">Réseau</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="NavBackup">Sauvegarde et restauration</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="NavSettings">Paramètres</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="NavAbout">À propos</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="ModeSimple">Mode simple</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="ModeAdvanced">Mode avancé</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="AdminYes">Administrateur</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="AdminNo">Utilisateur standard</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="Refresh">Actualiser</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="Apply">Appliquer</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="Cancel">Annuler</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="Confirm">Confirmer</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="Close">Fermer</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="UndoLast">Annuler la dernière application</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="BackupNotice">Un point de restauration et une sauvegarde sont créés automatiquement avant tout changement. Cette étape ne peut pas être ignorée.</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="PreviewTitle">Aperçu des changements</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="Working">En cours…</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="Done">Terminé</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="Error">Une erreur s'est produite</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="Search">Rechercher…</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="All">Tous</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="RiskSafe">Sûr</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="RiskModerate">Modéré</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="RiskAdvanced">Avancé</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="RiskDangerous">Dangereux</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="StateApplied">Appliqué</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="StateNotApplied">Non appliqué</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="StateUnknown">Inconnu</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="StateUnsupported">Non pris en charge</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="CatGaming">Jeux</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="CatStreamingNetwork">Streaming et réseau</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="CatStartupServices">Démarrage et services</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="CatPrivacy">Confidentialité</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="CatDebloat">Désencombrement</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="CatCleanup">Nettoyage</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="CatVisual">Visuel</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="CatAudioInput">Audio et entrée</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="CatUpdatesSecurity">Mises à jour et sécurité</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="DashSub">L'état réel de votre système — aucune donnée fictive.</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="Cpu">Processeur</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="Ram">Mémoire (RAM)</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="Gpu">Carte graphique</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="Disk">Disque</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="Os">Système d'exploitation</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="PowerScheme">Mode d'alimentation</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="Free">libre</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="Used">utilisé</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="FpsTitle">Mesure FPS et performances</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="FpsSub">Choisissez le processus du jeu ou du streaming et mesurez les images réelles dans cette application uniquement (sans overlay en jeu).</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="Process">Processus</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="DurationSec">Durée (secondes)</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="StartMeasure">Démarrer la mesure</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="SaveBefore">Enregistrer comme Avant</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="SaveAfter">Enregistrer comme Après</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="ExportReport">Exporter le rapport</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="AvgFps">FPS moyen</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="LowFps">1 % low FPS</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="FrameTime">Temps d'image</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="Frames">Images capturées</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="NoMeasureYet">Aucune mesure pour le moment.</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="ProfilesSub">Six profils prêts. Prévisualisez le plan, puis appliquez — sauvegarde obligatoire et annulation en un clic.</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="TweaksCount">réglages</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="PreviewPlan">Aperçu du plan</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="ApplyProfile">Appliquer le profil</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="TweaksSub">Chaque réglage affiche son état réel. Basculez les interrupteurs, puis appliquez en une fois.</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="DangerBanner">Avertissement : les réglages dangereux n'apparaissent qu'en mode avancé. Ils peuvent affecter la sécurité ou la stabilité — lisez bien la description avant d'appliquer.</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="FilterCategory">Catégorie</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="FilterRisk">Risque</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="FilterState">État</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="ApplySelected">Appliquer les changements sélectionnés</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="PendingChanges">changements en attente</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="RequiresAdmin">Admin requis</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="RequiresReboot">Redémarrage requis</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="StartupTitle">Programmes au démarrage</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="ServicesTitle">Services sélectionnés</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="Enabled">Activé</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="Disabled">Désactivé</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="StartMode">Mode de démarrage</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="AppsSub">Installez des applications de streaming et de jeux via winget officiel.</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="WingetOk">winget est disponible</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="WingetMissing">winget n'est pas disponible sur cet appareil — l'installation est honnêtement désactivée.</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="InstallSelected">Installer la sélection</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="UpgradeAll">Tout mettre à niveau</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="ExportList">Exporter la liste</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="ImportList">Importer une liste</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="FixesSub">Réparations prêtes avec un journal d'exécution clair.</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="Run">Exécuter</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="Log">Journal d'exécution</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="WizardTitle">Assistant Windows neuf</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="WizardSub">Une liste ordonnée pour un appareil neuf — suivez-la dans l'ordre.</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="ScriptTitle">Exécution de script</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="ScriptSub">Choisissez un script, vérifiez son contenu et son SHA-256, puis confirmez avant l'exécution.</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="PickFile">Choisir un fichier</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="CleanupTitle">Nettoyage des fichiers temporaires</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="Scan">Analyser</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="CleanNow">Nettoyer maintenant</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="RamTitle">Nettoyeur RAM réel</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="RamSub">Mesure réelle avant/après. Purger le standby ou réduire les working sets peut causer des saccades temporaires — utilisez-le en connaissance de cause.</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="Standby">Standby</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="TopProcesses">Processus les plus gourmands</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="CloseSelected">Fermer</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="SuspendSelected">Suspendre</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="PurgeStandby">Purger la liste standby</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="TrimWorkingSets">Réduire les working sets</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="CleanRam">Nettoyer la RAM</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="Before">Avant</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="After">Après</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="NetworkSub">Testez les serveurs DNS par ping réel, puis appliquez le plus rapide.</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="TestDns">Tester les DNS</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="SetDns">Définir</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="ResetDns">DNS automatique</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="FlushDns">Vider le cache DNS</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="PingTest">Test ping et gigue</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="Host">Hôte</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="HostsTitle">Éditeur du fichier HOSTS</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="HostsSub">L'enregistrement requiert généralement les droits administrateur.</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="Save">Enregistrer</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="Load">Charger</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="BackupSub">Chaque application crée une sauvegarde. L'annulation restaure le dernier état.</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="NoBackups">Aucune sauvegarde pour le moment.</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="ExportProfile">Exporter le profil JSON</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="ImportProfile">Importer un profil JSON</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="RestorePointNote">Note : un point de restauration est créé automatiquement avant chaque application (si la Protection du système est activée).</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="SettingsSub">Les paramètres sont enregistrés localement sur votre appareil uniquement.</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="Language">Langue</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="InterfaceMode">Mode d'interface</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="ReducedMotion">Réduire les animations</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="CrashReports">Rapports de plantage (optionnel)</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="CrashNote">Rien n'est envoyé automatiquement. Le rapport est enregistré localement et vous le relisez avant tout partage manuel.</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="CheckUpdates">Vérifier les mises à jour</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="RestartAdmin">Redémarrer en administrateur</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="AlreadyAdmin">L'application fonctionne déjà en administrateur.</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="AboutVersion">Version</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="AboutLicense">Gratuit et open source sous GPL-3.0. Distribué sur GitHub en installateur et portable.</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="AboutPrivacy">Confidentialité : aucune collecte de données, aucun suivi, rien n'est envoyé automatiquement. Tout reste sur votre appareil.</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="AboutCredits">Remerciements et inspiration : des projets open source ont inspiré certaines idées (Optimizer, GTweak, winutil) — le code ici est original.</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="ConfirmDangerous">Cette action est dangereuse. Êtes-vous sûr ?</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="SelectSomething">Sélectionnez au moins un élément.</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="Saved">Enregistré</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="AvPromptTitle">Avertissement antivirus</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="AvPromptBody">Votre antivirus semble avoir bloqué certains changements. Vous pouvez le désactiver temporairement ou ajouter DZ STREAM BOOST à ses exclusions, puis réessayer. Attention : la désactivation réduit votre protection — réactivez l'antivirus immédiatement après. L'application ne désactive jamais la protection en silence.</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="StreamSession">Session de stream</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="StartStreamSession">Démarrer la session</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="EndStreamSession">Terminer la session</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="GameProfileAuto">Profil de jeu automatique</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="GameProfileAutoSub">Surveiller le jeu sélectionné et appliquer temporairement le profil Gaming, avec retour automatique à la fermeture.</sys:String>
+</ResourceDictionary>

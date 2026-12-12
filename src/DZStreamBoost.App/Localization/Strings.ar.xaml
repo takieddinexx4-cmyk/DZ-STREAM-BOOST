@@ -1,0 +1,163 @@
+<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <!-- DZ STREAM BOOST strings: ar (152 keys, same keys in ar/en/fr) -->
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="AppTitle">DZ STREAM BOOST</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="AppTagline">تحسين الألعاب والبث — آمن وقابل للتراجع</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="GrpMain">الرئيسية</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="GrpAdvanced">متقدم</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="GrpTools">الأدوات</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="GrpSystem">النظام</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="NavDashboard">لوحة القيادة</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="NavProfiles">ملفات التحسين</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="NavTweaks">التعديلات المتقدمة</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="NavStartup">بدء التشغيل والخدمات</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="NavApps">التطبيقات</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="NavFixes">الإصلاحات</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="NavCleanup">التنظيف والرام</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="NavNetwork">الشبكة</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="NavBackup">النسخ والاستعادة</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="NavSettings">الإعدادات</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="NavAbout">حول البرنامج</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="ModeSimple">الوضع البسيط</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="ModeAdvanced">الوضع المتقدم</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="AdminYes">مسؤول (Admin)</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="AdminNo">مستخدم عادي</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="Refresh">تحديث</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="Apply">تطبيق</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="Cancel">إلغاء</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="Confirm">تأكيد</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="Close">إغلاق</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="UndoLast">التراجع عن آخر تطبيق</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="BackupNotice">سيتم إنشاء نقطة استعادة ونسخة احتياطية تلقائيًا قبل أي تغيير. لا يمكن تخطي هذه الخطوة.</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="PreviewTitle">معاينة التغييرات</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="Working">جارٍ العمل…</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="Done">تم</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="Error">حدث خطأ</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="Search">ابحث…</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="All">الكل</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="RiskSafe">آمن</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="RiskModerate">متوسط</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="RiskAdvanced">متقدم</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="RiskDangerous">خطير</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="StateApplied">مُطبَّق</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="StateNotApplied">غير مُطبَّق</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="StateUnknown">غير معروف</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="StateUnsupported">غير مدعوم</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="CatGaming">الألعاب</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="CatStreamingNetwork">البث والشبكة</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="CatStartupServices">بدء التشغيل والخدمات</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="CatPrivacy">الخصوصية</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="CatDebloat">إزالة التطبيقات الزائدة</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="CatCleanup">التنظيف</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="CatVisual">الشكل والواجهة</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="CatAudioInput">الصوت والميكروفون</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="CatUpdatesSecurity">التحديثات والأمان</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="DashSub">حالة جهازك الحقيقية الآن — بدون بيانات وهمية.</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="Cpu">المعالج</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="Ram">الذاكرة (RAM)</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="Gpu">بطاقة الرسوميات</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="Disk">القرص</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="Os">نظام التشغيل</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="PowerScheme">خطة الطاقة</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="Free">حر</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="Used">مستخدم</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="FpsTitle">قياس FPS والأداء</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="FpsSub">اختر عملية اللعبة أو برنامج البث وقِس الإطارات الحقيقية داخل البرنامج فقط (بدون Overlay داخل اللعبة).</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="Process">العملية</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="DurationSec">المدة (ثوانٍ)</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="StartMeasure">ابدأ القياس</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="SaveBefore">حفظ كـ «قبل»</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="SaveAfter">حفظ كـ «بعد»</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="ExportReport">تصدير تقرير</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="AvgFps">متوسط FPS</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="LowFps">1% Low FPS</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="FrameTime">زمن الإطار</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="Frames">إطارات مُلتقطة</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="NoMeasureYet">لا توجد نتيجة قياس بعد.</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="ProfilesSub">ستة ملفات جاهزة. عاين الخطة أولًا، ثم طبّق — مع نسخ احتياطي إلزامي وتراجع بنقرة.</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="TweaksCount">تعديلًا</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="PreviewPlan">معاينة الخطة</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="ApplyProfile">تطبيق الملف</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="TweaksSub">كل تعديل يعرض حالته الحقيقية. بدّل المفاتيح ثم طبّق التغييرات دفعة واحدة.</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="DangerBanner">تحذير: التعديلات الخطيرة ظاهرة في الوضع المتقدم فقط. قد تؤثر في الأمان أو الاستقرار — اقرأ الوصف جيدًا قبل التطبيق.</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="FilterCategory">التصنيف</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="FilterRisk">المخاطرة</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="FilterState">الحالة</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="ApplySelected">تطبيق التغييرات المحددة</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="PendingChanges">تغييرات معلّقة</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="RequiresAdmin">يتطلب مسؤولًا</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="RequiresReboot">يتطلب إعادة تشغيل</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="StartupTitle">برامج بدء التشغيل</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="ServicesTitle">خدمات مختارة</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="Enabled">مفعّل</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="Disabled">معطّل</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="StartMode">وضع البدء</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="AppsSub">تثبيت برامج البث والألعاب عبر winget الرسمي.</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="WingetOk">winget متاح</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="WingetMissing">winget غير متاح على هذا الجهاز — التثبيت معطّل بصدق.</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="InstallSelected">تثبيت المحدد</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="UpgradeAll">ترقية الكل</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="ExportList">تصدير القائمة</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="ImportList">استيراد قائمة</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="FixesSub">إصلاحات جاهزة مع سجل تنفيذ واضح.</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="Run">تشغيل</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="Log">سجل التنفيذ</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="WizardTitle">معالج Windows جديد</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="WizardSub">قائمة خطوات مرتبة لجهاز جديد — نفّذها بالترتيب.</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="ScriptTitle">تشغيل سكربت</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="ScriptSub">اختر ملف سكربت، راجع محتواه وبصمة SHA-256، ثم أكّد قبل التشغيل.</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="PickFile">اختر ملفًا</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="CleanupTitle">تنظيف الملفات المؤقتة</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="Scan">فحص</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="CleanNow">نظّف الآن</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="RamTitle">منظّف الرام الحقيقي</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="RamSub">قياس قبل/بعد حقيقي. إفراغ Standby أو تقليص Working Sets قد يسبب تقطيعًا مؤقتًا — استخدمه بوعي.</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="Standby">Standby</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="TopProcesses">أعلى العمليات استهلاكًا</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="CloseSelected">إغلاق</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="SuspendSelected">تعليق</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="PurgeStandby">إفراغ قائمة Standby</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="TrimWorkingSets">تقليص Working Sets</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="CleanRam">تنظيف الرام</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="Before">قبل</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="After">بعد</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="NetworkSub">اختبر خوادم DNS بالبينغ الحقيقي ثم طبّق الأسرع.</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="TestDns">اختبار DNS</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="SetDns">تعيين</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="ResetDns">إعادة DNS التلقائي</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="FlushDns">تفريغ كاش DNS</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="PingTest">اختبار البينغ والاهتزاز</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="Host">المضيف</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="HostsTitle">محرر ملف HOSTS</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="HostsSub">الحفظ يتطلب صلاحيات مسؤول عادةً.</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="Save">حفظ</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="Load">تحميل</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="BackupSub">كل تطبيق ينشئ نسخة احتياطية. التراجع يعيد آخر حالة.</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="NoBackups">لا توجد نسخ احتياطية بعد.</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="ExportProfile">تصدير ملف JSON</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="ImportProfile">استيراد ملف JSON</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="RestorePointNote">ملاحظة: نقطة استعادة النظام تُنشأ تلقائيًا قبل كل تطبيق (إن كانت حماية النظام مفعّلة في Windows).</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="SettingsSub">تُحفظ الإعدادات محليًا على جهازك فقط.</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="Language">اللغة</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="InterfaceMode">وضع الواجهة</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="ReducedMotion">تقليل الحركة</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="CrashReports">تقارير الأعطال (اختياري)</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="CrashNote">لا يُرسل أي شيء تلقائيًا. التقرير يُحفظ محليًا وتراجعه بنفسك قبل أي مشاركة يدوية.</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="CheckUpdates">التحقق من التحديثات</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="RestartAdmin">إعادة التشغيل كمسؤول</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="AlreadyAdmin">البرنامج يعمل كمسؤول بالفعل.</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="AboutVersion">الإصدار</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="AboutLicense">مجاني ومفتوح المصدر بترخيص GPL-3.0. يُوزَّع عبر GitHub بمثبّت ونسخة محمولة.</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="AboutPrivacy">الخصوصية: لا جمع بيانات، لا تتبّع، لا إرسال تلقائي لأي شيء. كل شيء يبقى على جهازك.</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="AboutCredits">شكر وإلهام: مشاريع مفتوحة المصدر ألهمت بعض الأفكار (Optimizer وGTweak وwinutil) — الكود هنا أصلي.</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="ConfirmDangerous">هذا الإجراء خطير. هل أنت متأكد؟</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="SelectSomething">اختر عنصرًا واحدًا على الأقل.</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="Saved">تم الحفظ</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="AvPromptTitle">تنبيه مضاد الفيروسات</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="AvPromptBody">يبدو أن مضاد الفيروسات منع بعض التغييرات. يمكنك تعطيله مؤقتًا أو إضافة DZ STREAM BOOST إلى الاستثناءات ثم إعادة المحاولة. تنبيه: التعطيل يقلل حماية جهازك، فأعد تفعيل مضاد الفيروسات فور الانتهاء. لن يعطّل البرنامج الحماية بصمت أبدًا.</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="StreamSession">جلسة البث</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="StartStreamSession">بدء جلسة البث</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="EndStreamSession">إنهاء جلسة البث</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="GameProfileAuto">ملف لعبة تلقائي</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="GameProfileAutoSub">مراقبة اللعبة المختارة وتطبيق ملف Gaming مؤقتًا مع تراجع تلقائي عند إغلاقها.</sys:String>
+</ResourceDictionary>

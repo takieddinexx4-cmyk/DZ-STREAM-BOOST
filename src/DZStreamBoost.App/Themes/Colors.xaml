@@ -1,0 +1,58 @@
+<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <!-- DZ STREAM BOOST design tokens: dark glass + emerald/cyan glow.
+       Radii: card 16, control 10, pill 999. Motion: page 260ms, hover 160ms, press scale 0.97. -->
+  <Color x:Key="DzBgColor">#0B0F1A</Color>
+  <Color x:Key="DzBg2Color">#0E1424</Color>
+  <Color x:Key="DzSurfaceColor">#151D33</Color>
+  <Color x:Key="DzSurface2Color">#1B2542</Color>
+  <Color x:Key="DzBorderColor">#2A3757</Color>
+  <Color x:Key="DzTextColor">#F2F5FF</Color>
+  <Color x:Key="DzMutedColor">#9AA7C7</Color>
+  <Color x:Key="DzAccentColor">#00E676</Color>
+  <Color x:Key="DzAccent2Color">#00D4FF</Color>
+  <Color x:Key="DzDangerColor">#FF5252</Color>
+  <Color x:Key="DzWarningColor">#FFB300</Color>
+  <Color x:Key="DzVioletColor">#7C6CFF</Color>
+
+  <SolidColorBrush x:Key="DzBg" Color="{StaticResource DzBgColor}"/>
+  <SolidColorBrush x:Key="DzSurface" Color="{StaticResource DzSurfaceColor}"/>
+  <SolidColorBrush x:Key="DzSurface2" Color="{StaticResource DzSurface2Color}"/>
+  <SolidColorBrush x:Key="DzBorder" Color="{StaticResource DzBorderColor}"/>
+  <SolidColorBrush x:Key="DzText" Color="{StaticResource DzTextColor}"/>
+  <SolidColorBrush x:Key="DzMuted" Color="{StaticResource DzMutedColor}"/>
+  <SolidColorBrush x:Key="DzAccent" Color="{StaticResource DzAccentColor}"/>
+  <SolidColorBrush x:Key="DzAccent2" Color="{StaticResource DzAccent2Color}"/>
+  <SolidColorBrush x:Key="DzDanger" Color="{StaticResource DzDangerColor}"/>
+  <SolidColorBrush x:Key="DzWarning" Color="{StaticResource DzWarningColor}"/>
+  <SolidColorBrush x:Key="DzViolet" Color="{StaticResource DzVioletColor}"/>
+  <SolidColorBrush x:Key="DzGlass" Color="#B3151D33"/>
+  <SolidColorBrush x:Key="DzGlassLight" Color="#1FFFFFFF"/>
+
+  <LinearGradientBrush x:Key="DzGradient" StartPoint="0,0" EndPoint="1,1">
+    <GradientStop Color="#00E676" Offset="0"/>
+    <GradientStop Color="#00D4FF" Offset="1"/>
+  </LinearGradientBrush>
+  <LinearGradientBrush x:Key="DzGradientDanger" StartPoint="0,0" EndPoint="1,1">
+    <GradientStop Color="#FF5252" Offset="0"/>
+    <GradientStop Color="#FF7A45" Offset="1"/>
+  </LinearGradientBrush>
+  <LinearGradientBrush x:Key="DzWindowBg" StartPoint="0,0" EndPoint="1,1">
+    <GradientStop Color="#0B0F1A" Offset="0"/>
+    <GradientStop Color="#0E1730" Offset="0.55"/>
+    <GradientStop Color="#0B1226" Offset="1"/>
+  </LinearGradientBrush>
+  <RadialGradientBrush x:Key="DzGlow" GradientOrigin="0.5,0.5" Center="0.5,0.5" RadiusX="0.5" RadiusY="0.5">
+    <GradientStop Color="#3300E676" Offset="0"/>
+    <GradientStop Color="#0000E676" Offset="1"/>
+  </RadialGradientBrush>
+
+  <FontFamily x:Key="DzFont">Segoe UI Variable Text, Segoe UI, Tahoma</FontFamily>
+  <FontFamily x:Key="DzFontDisplay">Segoe UI Variable Display, Segoe UI, Tahoma</FontFamily>
+  <FontFamily x:Key="DzIconFont">Segoe MDL2 Assets, Segoe Fluent Icons</FontFamily>
+
+  <CornerRadius x:Key="DzRadiusCard">16</CornerRadius>
+  <CornerRadius x:Key="DzRadiusControl">10</CornerRadius>
+  <Duration x:Key="DzPageDuration">0:0:0.26</Duration>
+  <Duration x:Key="DzHoverDuration">0:0:0.16</Duration>
+</ResourceDictionary>
