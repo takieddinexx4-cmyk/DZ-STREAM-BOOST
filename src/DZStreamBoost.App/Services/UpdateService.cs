@@ -16,7 +16,7 @@ namespace DZStreamBoost.App.Services;
 /// </summary>
 public sealed class UpdateService : IUpdateService
 {
-    public const string CurrentVersion = "1.0.0-beta.1";
+    public const string CurrentVersion = "1.0.0-beta.2";
     private const string ApiUrl =
         "https://api.github.com/repos/takieddinexx4-cmyk/DZ-STREAM-BOOST/releases/latest";
 

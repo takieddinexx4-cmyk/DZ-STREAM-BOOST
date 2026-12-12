@@ -116,7 +116,7 @@ public static class CrashReporter
             var path = Path.Combine(AppPaths.LogDir, $"crash-{DateTime.Now:yyyyMMdd-HHmmss}.txt");
             File.WriteAllText(path,
                 $"DZ STREAM BOOST crash report (local only, not sent)\nSource: {source}\n" +
-                $"Time: {DateTime.Now:O}\nVersion: 1.0.0-beta.1\n\n{ex}\n");
+                $"Time: {DateTime.Now:O}\nVersion: 1.0.0-beta.2\n\n{ex}\n");
             AppLog.Error($"Crash report written locally: {path}");
         }
         catch { /* never throw from a crash handler */ }

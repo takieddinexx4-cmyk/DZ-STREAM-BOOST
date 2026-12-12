@@ -19,8 +19,10 @@ Rules enforced across catalog + engine:
   the service registry key, active power scheme via `powercfg`, special-handler
   checks). Unreadable state is `Unknown`.
 - Applying always goes through the mandatory restore point + backup flow
-  (see [SAFETY.md](SAFETY.md)); reverting uses the definition's reverted values,
-  and Undo restores the exact originals from the latest backup.
+  (see [SAFETY.md](SAFETY.md)); reverting uses the definition's reverted values.
+  Undo restores captured originals for Registry/Service/PowerScheme operations;
+  `Special` handlers may only offer a best-effort reverse action and must disclose
+  limitations (e.g. Store apps are not automatically reinstalled).
 - Special operations: `remove-edge`, `remove-webview2` (dependency check, official
   uninstallers, documented winget reinstall), `disable-defender` (policy-based,
   honest Tamper Protection failure), `disable-firewall` (`netsh advfirewall`),

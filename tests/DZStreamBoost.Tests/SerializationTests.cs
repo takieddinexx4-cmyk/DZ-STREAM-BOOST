@@ -66,7 +66,7 @@ public class SerializationTests
 
         Assert.NotNull(back);
         Assert.Equal("DZ STREAM BOOST", back!.App);
-        Assert.Equal("1.0.0-beta.1", back.Version);
+        Assert.Equal("1.0.0-beta.2", back.Version);
         Assert.Equal(export.TweakIds, back.TweakIds);
         Assert.Equal(export.AppWingetIds, back.AppWingetIds);
         Assert.NotNull(back.Settings);

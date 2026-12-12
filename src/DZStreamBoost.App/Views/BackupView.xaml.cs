@@ -101,7 +101,7 @@ public partial class BackupView : UserControl
             var export = new ProfileExport
             {
                 App = "DZ STREAM BOOST",
-                Version = "1.0.0-beta.1",
+                Version = "1.0.0-beta.2",
                 TweakIds = applied,
                 AppWingetIds = new List<string>(),
                 Settings = _vm.Settings

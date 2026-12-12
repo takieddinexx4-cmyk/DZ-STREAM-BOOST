@@ -5,7 +5,7 @@
   #define SourceDir "..\publish"
 #endif
 #define AppName "DZ STREAM BOOST"
-#define AppVersion "1.0.0-beta.1"
+#define AppVersion "1.0.0-beta.2"
 #define AppPublisher "DZ STREAM BOOST contributors"
 #define AppExe "DZStreamBoost.exe"
 

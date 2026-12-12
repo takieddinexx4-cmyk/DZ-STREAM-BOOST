@@ -1,3 +1,15 @@
+## 1.0.0-beta.2 — compatibility, history, and branding update
+
+- Added the redesigned transparent DZ emblem and regenerated the Windows application icon.
+- Added a dedicated local Operation History screen and per-operation success/failure plus verification log records.
+- Verification state `Unknown` now fails the apply result instead of being treated as an acceptable outcome.
+- Added an early administrator check because mandatory restore-point creation requires elevation for every change operation.
+- Expanded portable publishing to x64, x86, and ARM64 packages; documented the .NET 8 Windows support floor.
+- Corrected rollback documentation: special operations may have best-effort reverse handlers and cannot all guarantee exact restoration.
+- Reduced the minimum window size to improve usability on smaller displays.
+
+**Validation note:** catalog validation and XML/JSON checks pass in the development environment. A .NET SDK and Windows runtime are not available here, so WPF build, tests, packaged launch, and hardware/OS testing remain required in Windows CI.
+
 # Changelog
 
 ## 1.0.0-beta.1 — first full Beta

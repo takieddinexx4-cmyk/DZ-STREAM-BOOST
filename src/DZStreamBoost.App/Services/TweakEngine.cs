@@ -80,27 +80,40 @@ public sealed partial class TweakEngine : ITweakEngine
         IProgress<string>? progress = null, CancellationToken ct = default)
     {
         if (tweaks.Count == 0)
+        {
+            AppLog.Warn("APPLY|SKIPPED|No tweaks selected.");
             return new ApplyResult(false, "No tweaks selected.", null, Array.Empty<string>());
+        }
 
         var build = Environment.OSVersion.Version.Build;
         var unsupported = tweaks.Where(t => !t.IsSupportedOnBuild(build)).ToList();
         if (unsupported.Count > 0)
-            return new ApplyResult(false,
-                $"Not supported on Windows build {build}: {string.Join(", ", unsupported.Select(t => t.Id))}. Nothing was changed.",
-                null, Array.Empty<string>());
+        {
+            var reason = $"Not supported on Windows build {build}: {string.Join(", ", unsupported.Select(t => t.Id))}. Nothing was changed.";
+            AppLog.Error($"APPLY|BLOCKED|{reason}");
+            return new ApplyResult(false, reason, null, Array.Empty<string>());
+        }
 
-        if (tweaks.Any(t => t.RequiresAdmin) && !ElevationHelper.IsAdmin())
-            return new ApplyResult(false,
-                "Administrator rights are required for the selected tweaks. Restart DZ STREAM BOOST as administrator; nothing was changed.",
-                null, Array.Empty<string>());
+        // The safety contract requires a Windows restore point before every change.
+        // Check elevation before attempting it so HKCU-only tweaks do not fail later
+        // with a confusing Checkpoint-Computer error.
+        if (!ElevationHelper.IsAdmin())
+        {
+            const string reason = "Administrator rights are required to create the mandatory Windows restore point and backup before changes. Restart DZ STREAM BOOST as administrator; nothing was changed.";
+            AppLog.Error("APPLY|BLOCKED|" + reason);
+            return new ApplyResult(false, reason, null, Array.Empty<string>());
+        }
 
         // MANDATORY restore point — no skip.
         progress?.Report("Creating Windows restore point (mandatory)…");
         var (rpOk, rpNote) = await EnsureRestorePointAsync(progress, ct).ConfigureAwait(false);
         if (!rpOk)
+        {
+            AppLog.Error("APPLY|BLOCKED|Restore point failed|" + rpNote);
             return new ApplyResult(false,
                 "STOPPED: the mandatory restore point could not be created, so no changes were made. " + rpNote,
                 null, Array.Empty<string>());
+        }
 
         // MANDATORY backup of originals BEFORE any change.
         var record = new BackupRecord
@@ -116,6 +129,7 @@ public sealed partial class TweakEngine : ITweakEngine
         try { await File.WriteAllTextAsync(backupPath, JsonSerializer.Serialize(record, Json), ct).ConfigureAwait(false); }
         catch (Exception ex)
         {
+            AppLog.Error($"APPLY|BLOCKED|Backup write failed|{ex}");
             return new ApplyResult(false,
                 $"STOPPED: the mandatory backup could not be written ({ex.Message}), so no changes were made.",
                 null, Array.Empty<string>());
@@ -133,21 +147,43 @@ public sealed partial class TweakEngine : ITweakEngine
                 try
                 {
                     var err = await ApplyOperationAsync(op, revert, progress, ct).ConfigureAwait(false);
-                    if (err is not null) { errors.Add($"{tweak.Id}: {err}"); avConflict |= LooksLikeAvBlock(err); }
+                    if (err is not null)
+                    {
+                        errors.Add($"{tweak.Id}: {err}");
+                        avConflict |= LooksLikeAvBlock(err);
+                        AppLog.Error($"OPERATION|FAILED|{(revert ? "REVERT" : "APPLY")}|{tweak.Id}|{op.Kind}|{op.SpecialId ?? op.Name ?? op.ServiceName ?? op.Path ?? "(unknown)"}|{err}");
+                    }
+                    else
+                    {
+                        AppLog.Info($"OPERATION|SUCCESS|{(revert ? "REVERT" : "APPLY")}|{tweak.Id}|{op.Kind}|{op.SpecialId ?? op.Name ?? op.ServiceName ?? op.Path ?? "(unknown)"}");
+                    }
                 }
                 catch (UnauthorizedAccessException ex)
                 {
                     errors.Add($"{tweak.Id}: access denied ({ex.Message})");
                     avConflict = true;
+                    AppLog.Error($"OPERATION|FAILED|{(revert ? "REVERT" : "APPLY")}|{tweak.Id}|{op.Kind}|ACCESS_DENIED|{ex.Message}");
                 }
-                catch (Exception ex) { errors.Add($"{tweak.Id}: {ex.Message}"); avConflict |= LooksLikeAvBlock(ex.Message); }
+                catch (Exception ex)
+                {
+                    errors.Add($"{tweak.Id}: {ex.Message}");
+                    avConflict |= LooksLikeAvBlock(ex.Message);
+                    AppLog.Error($"OPERATION|FAILED|{(revert ? "REVERT" : "APPLY")}|{tweak.Id}|{op.Kind}|EXCEPTION|{ex}");
+                }
             }
             // Verify by re-reading real state.
             var state = await GetStateAsync(tweak, ct).ConfigureAwait(false);
             var expected = revert ? TweakState.NotApplied : TweakState.Applied;
-            if (state != expected && state != TweakState.Unknown)
-                errors.Add($"{tweak.Id}: verification read back '{state}' instead of '{expected}'.");
-            AppLog.Info($"{(revert ? "Revert" : "Apply")} {tweak.Id} -> state {state}");
+            if (state != expected)
+            {
+                var verificationError = $"{tweak.Id}: verification read back '{state}' instead of '{expected}'.";
+                errors.Add(verificationError);
+                AppLog.Error($"VERIFICATION|FAILED|{tweak.Id}|expected={expected}|actual={state}");
+            }
+            else
+            {
+                AppLog.Info($"VERIFICATION|SUCCESS|{tweak.Id}|state={state}");
+            }
         }
 
         var needsReboot = tweaks.Any(t => t.RequiresReboot);
@@ -167,20 +203,37 @@ public sealed partial class TweakEngine : ITweakEngine
     {
         var latest = ListBackupFiles().FirstOrDefault();
         if (latest is null)
+        {
+            AppLog.Warn("UNDO|BLOCKED|No backup found.");
             return new ApplyResult(false, "No backup found — there is nothing to undo.", null, Array.Empty<string>());
+        }
 
         BackupRecord? record;
         try { record = JsonSerializer.Deserialize<BackupRecord>(await File.ReadAllTextAsync(latest, ct).ConfigureAwait(false)); }
-        catch (Exception ex) { return new ApplyResult(false, $"Backup file is unreadable: {ex.Message}", latest, Array.Empty<string>()); }
-        if (record is null) return new ApplyResult(false, "Backup file is empty.", latest, Array.Empty<string>());
+        catch (Exception ex)
+        {
+            AppLog.Error($"UNDO|BLOCKED|Backup file unreadable|{ex}");
+            return new ApplyResult(false, $"Backup file is unreadable: {ex.Message}", latest, Array.Empty<string>());
+        }
+        if (record is null)
+        {
+            AppLog.Error("UNDO|BLOCKED|Backup file is empty.");
+            return new ApplyResult(false, "Backup file is empty.", latest, Array.Empty<string>());
+        }
 
         if (!ElevationHelper.IsAdmin())
+        {
+            AppLog.Error("UNDO|BLOCKED|Administrator rights required.");
             return new ApplyResult(false, "Administrator rights are required to undo. Nothing was changed.", latest, Array.Empty<string>());
+        }
 
         progress?.Report("Creating Windows restore point before undo (mandatory)…");
         var (rpOk, rpNote) = await EnsureRestorePointAsync(progress, ct).ConfigureAwait(false);
         if (!rpOk)
+        {
+            AppLog.Error("UNDO|BLOCKED|Restore point failed|" + rpNote);
             return new ApplyResult(false, "STOPPED: mandatory restore point failed, undo not performed. " + rpNote, latest, Array.Empty<string>());
+        }
 
         var errors = new List<string>();
         foreach (var entry in record.Entries)
@@ -190,14 +243,23 @@ public sealed partial class TweakEngine : ITweakEngine
             try
             {
                 var err = await RestoreEntryAsync(entry, progress, ct).ConfigureAwait(false);
-                if (err is not null) errors.Add($"{entry.TweakId}: {err}");
+                if (err is not null)
+                {
+                    errors.Add($"{entry.TweakId}: {err}");
+                    AppLog.Error($"OPERATION|FAILED|UNDO|{entry.TweakId}|{entry.Kind}|{entry.Target}|{err}");
+                }
+                else AppLog.Info($"OPERATION|SUCCESS|UNDO|{entry.TweakId}|{entry.Kind}|{entry.Target}");
             }
-            catch (Exception ex) { errors.Add($"{entry.TweakId}: {ex.Message}"); }
+            catch (Exception ex)
+            {
+                errors.Add($"{entry.TweakId}: {ex.Message}");
+                AppLog.Error($"OPERATION|FAILED|UNDO|{entry.TweakId}|{entry.Kind}|{entry.Target}|{ex}");
+            }
         }
         AppLog.Info($"Undo of {latest}: {errors.Count} error(s).");
         return new ApplyResult(errors.Count == 0,
             errors.Count == 0
-                ? $"Undid '{record.Description}' — original values restored exactly. {rpNote}"
+                ? $"Undo handlers completed for '{record.Description}'. Registry/service/power values are restored from captured originals; special operations may have documented limits (for example, removed Store apps may need reinstalling). {rpNote}"
                 : $"Undo finished with {errors.Count} problem(s). {rpNote}",
             latest, errors);
     }

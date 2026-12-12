@@ -46,7 +46,7 @@ public class AppSettings
 public class ProfileExport
 {
     public string App { get; set; } = "DZ STREAM BOOST";
-    public string Version { get; set; } = "1.0.0-beta.1";
+    public string Version { get; set; } = "1.0.0-beta.2";
     public List<string> TweakIds { get; set; } = new();
     public List<string> AppWingetIds { get; set; } = new();
     public AppSettings? Settings { get; set; }

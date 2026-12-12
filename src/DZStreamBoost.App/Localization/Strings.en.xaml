@@ -160,4 +160,5 @@
   <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="EndStreamSession">End stream session</sys:String>
   <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="GameProfileAuto">Automatic game profile</sys:String>
   <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="GameProfileAutoSub">Watch the selected game and temporarily apply the Gaming profile, reverting automatically when it closes.</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="NavHistory">Operation history</sys:String>
 </ResourceDictionary>

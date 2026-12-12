@@ -6,7 +6,7 @@
     <LangVersion>latest</LangVersion>
     <AssemblyName>DZStreamBoost.Core</AssemblyName>
     <RootNamespace>DZStreamBoost.Core</RootNamespace>
-    <Version>1.0.0-beta.1</Version>
+    <Version>1.0.0-beta.2</Version>
     <Description>Core catalog, models and service contracts for DZ STREAM BOOST.</Description>
   </PropertyGroup>
   <ItemGroup>

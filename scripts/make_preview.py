@@ -60,7 +60,7 @@ def sidebar(d, active="Dashboard", hover=None):
                         outline=VIOLET + (90,), width=1)
     d.text((48, 48), "DZ STREAM", font=font(30, True), fill=TEXT)
     d.text((48, 86), "BOOST", font=font(30, True), fill=CYAN)
-    d.text((48, 128), "1.0.0-beta.1", font=font(15), fill=MUTED)
+    d.text((48, 128), "1.0.0-beta.2", font=font(15), fill=MUTED)
     y = 180
     for item in items:
         if item == active:

@@ -160,4 +160,5 @@
   <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="EndStreamSession">إنهاء جلسة البث</sys:String>
   <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="GameProfileAuto">ملف لعبة تلقائي</sys:String>
   <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="GameProfileAutoSub">مراقبة اللعبة المختارة وتطبيق ملف Gaming مؤقتًا مع تراجع تلقائي عند إغلاقها.</sys:String>
+  <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="NavHistory">سجل العمليات</sys:String>
 </ResourceDictionary>

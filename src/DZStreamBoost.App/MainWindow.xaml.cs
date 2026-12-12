@@ -48,6 +48,8 @@ public partial class MainWindow : Window
                 "M9,2 A7,7 0 1,0 9,16 A7,7 0 1,0 9,2 M2,9 H16 M9,2 C6,6 6,12 9,16 C12,12 12,6 9,2", true),
             new NavItem("backup", "NavBackup",
                 "M9,2 V11 M5,7 L9,11 L13,7 M3,14 H15 V16.5 H3 Z", false),
+            new NavItem("history", "NavHistory",
+                "M9,2 A7,7 0 1,0 16,9 M9,5 V9 L12,11 M13,2 H17 V6", false),
         }),
         new("GrpSystem", new[]
         {
@@ -157,6 +159,7 @@ public partial class MainWindow : Window
         "cleanup" => new CleanupRamView(_vm),
         "network" => new NetworkView(_vm),
         "backup" => new BackupView(_vm),
+        "history" => new HistoryView(_vm),
         "settings" => new SettingsView(_vm),
         "about" => new AboutView(_vm),
         _ => new DashboardView(_vm)

@@ -76,7 +76,7 @@ if lic.exists():
           "LICENSE is GPL-3.0 text")
 iss = ROOT / "installer" / "DZStreamBoost.iss"
 if iss.exists():
-    check("1.0.0-beta.1" in iss.read_text(encoding="utf-8"), "installer version is 1.0.0-beta.1")
+    check("1.0.0-beta.2" in iss.read_text(encoding="utf-8"), "installer version is 1.0.0-beta.2")
 
 print("== Services ==")
 svc = ROOT / "src" / "DZStreamBoost.App" / "Services"

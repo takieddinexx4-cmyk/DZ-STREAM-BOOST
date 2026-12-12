@@ -11,8 +11,10 @@ DZ STREAM BOOST changes real Windows settings, so safety is structural, not a ch
    There is no skip option and no bypass flag.
 2. **Mandatory backup.** Original registry values / service start modes / power scheme
    are written to a JSON backup under `%LOCALAPPDATA%\DZStreamBoost\backups`
-   before any change. Undo restores the exact originals (including deleting values
-   that did not exist).
+   before any change. For these typed operations, Undo restores captured originals
+   (including deleting values that did not exist). Some `Special` handlers can only
+   run a documented reverse action and cannot guarantee byte-for-byte restoration;
+   Store app removals, for example, require reinstalling the app separately.
 3. **Verification.** After applying, state is read back from the system and compared.
    Mixed/unreadable state is reported as `Unknown`, never guessed.
 4. **Dangerous tweaks** (Defender/Firewall disable, Edge/WebView2 removal, network
@@ -32,5 +34,6 @@ DZ STREAM BOOST changes real Windows settings, so safety is structural, not a ch
 8. **Explicitly rejected:** pirated activation, fake performance promises, blind
    HPET/IPv6 disabling, TrustedInstaller escalation, Shodan lookups, silent backup
    bypass, deleting provisioned packages.
-9. Elevation failures are honest: if admin rights are needed and missing, nothing
-   runs and the message says so.
+9. Every change currently requires administrator elevation because the mandatory
+   Windows restore point is part of the apply contract, even if the selected setting
+   itself is per-user. The app checks this before making any change and explains it.
